@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glow &amp; Grace Salon</title>
+<meta name="claude:search" content="A professional one-page website for a sample unisex salon in Koramangala, Bengaluru. Visitors browse six hair, skin and makeup services with starting prices, see how a visit works, meet the stylists, read FAQs and send a booking enquiry. Deep plum, blush and champagne styling with an elegant serif display face, like a boutique salon or spa landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: boutique salon. Plum ink on blush, magenta-rose accent, champagne gold detail. Editorial left-aligned bands, alternating light and dark. */
+:root{--bg:#fbf5f6;--surface:#ffffff;--tint:#f4e7eb;--ink:#2b1630;--muted:#6c5870;--accent:#a3305c;--accent-ink:#ffffff;--gold:#b08a4f;--line:#ead9de;--display:"Bodoni Moda",Georgia,"Times New Roman",serif;--body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--r:20px;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#170d19;--surface:#231527;--tint:#2b1a30;--ink:#f6e9ee;--muted:#c2adc4;--accent:#e57aa2;--accent-ink:#170d19;--gold:#d9b97e;--line:#3a2640;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#170d19;--surface:#231527;--tint:#2b1a30;--ink:#f6e9ee;--muted:#c2adc4;--accent:#e57aa2;--accent-ink:#170d19;--gold:#d9b97e;--line:#3a2640;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.12;text-wrap:balance;margin:0}h2{font-size:clamp(32px,4.2vw,48px)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}section{padding:88px 0}.kicker{display:inline-flex;align-items:center;gap:10px;font:700 12px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}.kicker::before{content:"";width:28px;height:1px;background:currentColor}
+.lead{color:var(--muted);max-width:58ch;margin:16px 0 0}.btn{display:inline-flex;align-items:center;gap:8px;padding:15px 28px;border-radius:999px;font:700 15px var(--body);text-decoration:none;border:1.5px solid var(--accent);cursor:pointer;transition:transform .2s,box-shadow .2s}.btn-p{background:var(--accent);color:var(--accent-ink)}.btn-p:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px var(--accent)}.btn-s{background:transparent;color:var(--accent)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}svg.i{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.topbar{background:var(--ink);color:var(--bg);font-size:13.5px}.topbar .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding-top:9px;padding-bottom:9px}.topbar span{opacity:.88}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}.logo svg{width:42px;height:42px}.logo b{display:block;font:600 21px/1 var(--display)}.logo small{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}.nav ul a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}.nav ul a:hover{color:var(--accent)}.nav .btn{padding:11px 22px}
+@media (max-width:900px){.nav ul{display:none}}@media (max-width:560px){.topbar .hide-s{display:none}}
+</style>
+<div class="topbar"><div class="wrap"><span>Open daily · 10 AM – 9 PM</span><span class="hide-s">5th Block, Koramangala, Bengaluru</span><span>Call / WhatsApp +91 98XXX XXXXX</span></div></div>
+<header>
+  <nav class="wrap nav" aria-label="Main">
+    <a class="logo" href="#top" aria-label="Glow and Grace home">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" fill="none" stroke="var(--gold)" stroke-width="1.2"/><text x="24" y="30.5" text-anchor="middle" font-family="Bodoni Moda, Georgia, serif" font-size="19" font-style="italic" fill="var(--accent)">G&amp;G</text></svg>
+      <span><b>Glow &amp; Grace</b><small>Unisex Salon</small></span>
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#process">Your Visit</a></li>
+      <li><a href="#team">Stylists</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-p" href="#book">Book Appointment</a>
+  </nav>
+</header>
+
+<style>
+.hero{padding:72px 0 88px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(42px,6vw,72px);letter-spacing:-.01em}.hero h1 em{color:var(--accent);font-style:italic}
+.hero .lead{font-size:19px;margin:24px 0 34px}.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.trust{display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px;margin-top:40px;padding-top:26px;border-top:1px solid var(--line)}
+.trust div{display:flex;flex-direction:column}.trust b{font:500 28px/1 var(--display);font-variant-numeric:tabular-nums}.trust span{font-size:13px;color:var(--muted);margin-top:6px}
+.stars{color:var(--gold);letter-spacing:2px;font-size:15px}
+.visual{position:relative;min-height:520px}
+.arch{position:absolute;inset:0 30px 0 40px;border-radius:260px 260px 28px 28px;background:radial-gradient(120% 60% at 30% 10%,color-mix(in srgb,var(--gold) 50%,transparent),transparent 60%),linear-gradient(165deg,var(--accent) 0%,#5b1a3d 55%,var(--ink) 100%);overflow:hidden}
+.arch::before{content:"";position:absolute;inset:16px;border:1px solid rgba(255,255,255,.35);border-radius:244px 244px 16px 16px}
+.arch svg{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:62%;opacity:.9}
+.float{position:absolute;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px -20px rgba(43,22,48,.45);font-size:14px;display:flex;gap:12px;align-items:center}
+.float .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--tint);color:var(--accent)}
+.float b{display:block;font-size:15px}.f1{left:0;top:56px}.f2{right:0;bottom:64px}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.visual{min-height:440px;max-width:460px;width:100%;margin:0 auto}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">Koramangala · Bengaluru</p>
+      <h1>Look your best in Koramangala, <em>without the wait.</em></h1>
+      <p class="lead">Certified stylists, spotless hygiene and appointments that actually start on time. Hair, skin and makeup for busy people who still care how they look.</p>
+      <div class="cta-row">
+        <a class="btn btn-p" href="#book">Book Your Appointment <span aria-hidden="true">→</span></a>
+        <a class="btn btn-s" href="#services">View Services &amp; Prices</a>
+      </div>
+      <div class="trust">
+        <div><b>4.8</b><span class="stars" aria-label="4.8 out of 5 stars">★★★★★</span></div>
+        <div><b>6 yrs</b><span>in Koramangala</span></div>
+        <div><b>100%</b><span>single-use kits</span></div>
+      </div>
+    </div>
+    <div class="visual">
+      <div class="arch" aria-hidden="true">
+        <svg viewBox="0 0 200 260" fill="none" stroke="rgba(255,255,255,.85)" stroke-width="1.4" stroke-linecap="round"><path d="M100 20c-38 0-62 30-62 72 0 30 10 52 26 66-8 18-28 28-44 38M100 20c38 0 62 30 62 72 0 30-10 52-26 66 8 18 28 28 44 38"/><path d="M70 92c4 26 14 46 30 52 16-6 26-26 30-52"/><path d="M58 70c20-24 64-28 92-4M64 54c24-18 58-18 80 2"/><path d="M88 108h4M108 108h4M94 126c4 3 8 3 12 0"/><path d="M72 196c8 20 18 40 28 52 10-12 20-32 28-52"/></svg>
+      </div>
+      <div class="float f1"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></span><span><b>Free consultation</b>with every service</span></div>
+      <div class="float f2"><span class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><b>On-time promise</b>your slot starts on time</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.promises{background:var(--tint)}
+.p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.p-grid article{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:30px}
+.p-grid .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);margin-bottom:20px}
+.p-grid h3{font-size:25px;margin-bottom:10px}.p-grid p{margin:0;color:var(--muted)}
+@media (max-width:900px){.p-grid{grid-template-columns:1fr}}
+</style>
+<section class="promises">
+  <div class="wrap">
+    <p class="kicker">Our promise</p>
+    <h2>Three things you can count on, every visit</h2>
+    <div class="p-grid">
+      <article><div class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></div><h3>On time, every time</h3><p>Your time matters. Book a slot and we start when we say we will, with no waiting around.</p></article>
+      <article><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.4 8.4-8 9-4.6-.6-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Hygiene you can see</h3><p>Single-use kits, sanitised tools and fresh towels for every client. Always.</p></article>
+      <article><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Stylists who listen</h3><p>We ask before we cut. You leave with the look you wanted, not the one we guessed.</p></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.svc-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.svc article{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:12px;transition:border-color .2s,transform .2s}
+.svc article:hover{border-color:var(--accent);transform:translateY(-3px)}
+.svc .top{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.svc .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--tint);color:var(--accent)}
+.svc .price{text-align:right;font-size:12px;color:var(--muted);line-height:1.3}.svc .price b{display:block;font:600 22px var(--display);color:var(--ink);font-variant-numeric:tabular-nums}
+.svc h3{font-size:24px}.svc .hook{font-style:italic;font-family:var(--display);color:var(--accent);margin:0;font-size:17px}
+.svc p{margin:0;color:var(--muted);font-size:15.5px}
+.svc .meta{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;color:var(--muted)}
+.svc .meta a{color:var(--accent);font-weight:700;text-decoration:none;white-space:nowrap}.svc .meta a:hover{text-decoration:underline}
+.note{font-size:13px;color:var(--muted);margin-top:18px}
+@media (max-width:1000px){.svc{grid-template-columns:1fr 1fr}}@media (max-width:640px){.svc{grid-template-columns:1fr}}
+</style>
+<section id="services">
+  <div class="wrap">
+    <div class="svc-head">
+      <div><p class="kicker">Services &amp; prices</p><h2>Hair, skin &amp; beauty services in Koramangala</h2></div>
+      <p class="lead" style="margin:0;max-width:42ch">Every service starts with a quick chat about what you want. Choose a service and book in under a minute.</p>
+    </div>
+    <div class="svc">
+      <article><div class="top"><span class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1L20 20M8.1 15.9L20 4"/></svg></span><span class="price">from<b>₹499</b></span></div><h3>Haircut &amp; Styling</h3><p class="hook">A cut that suits your face, your hair and your routine.</p><p>We study your face shape, hair texture and routine before we pick up the scissors, so the cut stays sharp a month later.</p><div class="meta"><span>45 min</span><a href="#book" data-svc="Haircut &amp; Styling">Book a haircut →</a></div></article>
+      <article><div class="top"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 3c3 4 6 7.5 6 11a6 6 0 01-12 0c0-3.5 3-7 6-11z"/><path d="M9 15a3 3 0 003 3"/></svg></span><span class="price">from<b>₹1,499</b></span></div><h3>Hair Colour &amp; Highlights</h3><p class="hook">Rich, even colour that looks natural and lasts.</p><p>Ammonia-free and professional ranges, a strand test when needed, and a shade matched to your skin tone.</p><div class="meta"><span>90 min</span><a href="#book" data-svc="Hair Colour &amp; Highlights">Choose your colour →</a></div></article>
+      <article><div class="top"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M5 4c4 3 4 6 0 9s-4 6 0 7M12 4c4 3 4 6 0 9s-4 6 0 7M19 4c4 3 4 6 0 9s-4 6 0 7"/></svg></span><span class="price">from<b>₹3,999</b></span></div><h3>Keratin &amp; Smoothening</h3><p class="hook">Say goodbye to frizz for months, not hours.</p><p>Tame frizz, cut styling time and get soft, easy hair, with clear aftercare advice so your results last.</p><div class="meta"><span>2–3 hrs</span><a href="#book" data-svc="Keratin &amp; Smoothening">Get frizz-free hair →</a></div></article>
+      <article><div class="top"><span class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span><span class="price">from<b>₹999</b></span></div><h3>Facials &amp; Clean-ups</h3><p class="hook">Fresh, glowing skin in under an hour.</p><p>Chosen for your skin type (oily, dry or sensitive) to deep-clean, hydrate and brighten while you relax.</p><div class="meta"><span>45–60 min</span><a href="#book" data-svc="Facials &amp; Clean-ups">Book a facial →</a></div></article>
+      <article><div class="top"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M9 3h6l-1 6h-4z"/><path d="M10 9v12h4V9"/></svg></span><span class="price">from<b>₹9,999</b></span></div><h3>Bridal &amp; Party Makeup</h3><p class="hook">Look like yourself, in your most confident version.</p><p>A trial session, long-wear professional products, and a look planned around your outfit and venue lighting.</p><div class="meta"><span>Trial included</span><a href="#book" data-svc="Bridal &amp; Party Makeup">Plan your look →</a></div></article>
+      <article><div class="top"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M7 21V9a2 2 0 014 0v6M11 13V6a2 2 0 014 0v9M15 12a2 2 0 014 0v3a6 6 0 01-6 6h-2a6 6 0 01-4-1.5"/></svg></span><span class="price">from<b>₹799</b></span></div><h3>Manicure &amp; Pedicure</h3><p class="hook">Neat, healthy hands and feet, the detail people notice.</p><p>Cleaned, shaped and softened with sterilised tools. Add nail art or gel polish for a finish that lasts weeks.</p><div class="meta"><span>60 min</span><a href="#book" data-svc="Manicure &amp; Pedicure">Book mani-pedi →</a></div></article>
+    </div>
+    <p class="note">Sample prices for this demo website. Final price is confirmed after your free consultation, with no surprise charges.</p>
+  </div>
+</section>
+
+<style>
+.process{background:var(--ink);color:var(--bg)}.process .lead{color:color-mix(in srgb,var(--bg) 75%,transparent)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:50px;counter-reset:s}
+.steps li{list-style:none;padding:0 26px 0 0;position:relative}
+.steps li::before{counter-increment:s;content:"0" counter(s);display:block;font:500 46px/1 var(--display);color:var(--gold);margin-bottom:18px}
+.steps li::after{content:"";position:absolute;top:22px;left:76px;right:20px;height:1px;background:color-mix(in srgb,var(--bg) 25%,transparent)}.steps li:last-child::after{display:none}
+.steps h3{font-size:23px;margin-bottom:8px}.steps p{margin:0;color:color-mix(in srgb,var(--bg) 72%,transparent);font-size:15.5px}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr;gap:36px}.steps li::after{display:none}}@media (max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="process" id="process">
+  <div class="wrap">
+    <p class="kicker">Your visit</p>
+    <h2>How a visit works</h2>
+    <p class="lead">Simple, unhurried, and planned around you, from the first message to the final mirror check.</p>
+    <ol class="steps" style="padding:0">
+      <li><h3>Book in 30 seconds</h3><p>Pick a service and time on WhatsApp or the form below. We confirm within minutes.</p></li>
+      <li><h3>Free consultation</h3><p>Tell us what you want. We check your hair or skin and agree on the look and the price.</p></li>
+      <li><h3>Your service</h3><p>Fresh single-use kit, sanitised tools, and a certified stylist who keeps you in the loop.</p></li>
+      <li><h3>Aftercare tips</h3><p>Leave with simple advice to keep your look fresh for longer at home.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.about{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.about blockquote{margin:22px 0 0;font:italic 500 23px/1.5 var(--display);border-left:3px solid var(--accent);padding-left:24px}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.checks li{display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.checks .ic{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--tint);color:var(--accent);flex:none}.checks .ic svg{width:18px;height:18px}
+.checks b{display:block}.checks span{color:var(--muted);font-size:15.5px}
+@media (max-width:900px){.about{grid-template-columns:1fr;gap:36px}}
+</style>
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <p class="kicker">About us</p>
+      <h2>Koramangala's neighbourhood salon, since 2020</h2>
+      <blockquote>Our certified team keeps up with the latest trends, but we never forget the basics: listen first, keep it clean, and make every visit feel like a break from your day.</blockquote>
+    </div>
+    <ul class="checks">
+      <li><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><div><b>Save time</b><span>Online &amp; WhatsApp booking, no queues.</span></div></li>
+      <li><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><div><b>Feel safe</b><span>Single-use kits and sanitised tools for every client.</span></div></li>
+      <li><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><div><b>Get the look you want</b><span>Free consultation before every service.</span></div></li>
+      <li><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></span><div><b>Pay fair prices</b><span>Clear menu, no surprise charges at the counter.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.team{background:var(--tint)}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.t-grid article{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px;text-align:left}
+.avatar{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font:500 28px var(--display);color:var(--accent-ink);background:linear-gradient(140deg,var(--accent),var(--gold));margin-bottom:18px}
+.t-grid h3{font-size:23px}.t-grid .role{color:var(--accent);font-size:14px;font-weight:700;margin:4px 0 10px}.t-grid p{margin:0;color:var(--muted);font-size:15.5px}
+@media (max-width:900px){.t-grid{grid-template-columns:1fr}}
+</style>
+<section class="team" id="team">
+  <div class="wrap">
+    <p class="kicker">Meet the team</p>
+    <h2>Certified stylists who listen first</h2>
+    <p class="lead">Sample team profiles for this demo website.</p>
+    <div class="t-grid">
+      <article><div class="avatar">A</div><h3>Ananya R.</h3><p class="role">Senior Hair Stylist</p><p>Precision cuts and low-maintenance styles for busy professionals.</p></article>
+      <article><div class="avatar">K</div><h3>Karthik M.</h3><p class="role">Colour Specialist</p><p>Natural-looking global colour, highlights and grey coverage.</p></article>
+      <article><div class="avatar">S</div><h3>Sneha P.</h3><p class="role">Skin &amp; Bridal Artist</p><p>Facials for Bengaluru skin and long-wear bridal looks.</p></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.rating{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:40px}
+.rating .big{font:500 76px/1 var(--display);font-variant-numeric:tabular-nums}.rating .stars{font-size:20px}
+.rating h2{font-size:clamp(26px,3vw,34px)}.rating p{margin:8px 0 0;color:var(--muted)}
+@media (max-width:820px){.rating{grid-template-columns:1fr;gap:20px;padding:28px}}
+</style>
+<section style="padding-top:0;padding-bottom:0;margin-top:88px">
+  <div class="wrap">
+    <div class="rating">
+      <div><div class="big">4.8</div><div class="stars" aria-label="4.8 out of 5 stars">★★★★★</div></div>
+      <div><h2>Rated 4.8 stars on Google by our Koramangala clients</h2><p>Read what clients say about our on-time service, hygiene and results, in their own words.</p></div>
+      <a class="btn btn-s" href="#contact">Read our Google reviews</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{display:grid;grid-template-columns:1fr 1.6fr;gap:56px}
+details{border-bottom:1px solid var(--line);padding:20px 0}details:first-child{border-top:1px solid var(--line)}
+summary{cursor:pointer;font:500 21px var(--display);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--tint);color:var(--accent);font:400 20px/1 var(--body)}
+details[open] summary::after{content:"−"}details p{margin:12px 0 0;color:var(--muted);max-width:60ch}
+@media (max-width:900px){.faq{grid-template-columns:1fr;gap:24px}}
+</style>
+<section id="faq">
+  <div class="wrap faq">
+    <div><p class="kicker">FAQ</p><h2>Before you book</h2><p class="lead">Still unsure? Message us a photo on WhatsApp and we'll suggest the right service.</p></div>
+    <div>
+      <details open><summary>Do I need an appointment?</summary><p>Walk-ins are welcome, but booking guarantees your slot and means zero waiting. It takes less than a minute on WhatsApp.</p></details>
+      <details><summary>Are your tools and products safe?</summary><p>Yes. We use single-use kits, sanitise all tools after every client and only use professional, branded products.</p></details>
+      <details><summary>How long does a keratin treatment last?</summary><p>Usually 3–5 months, depending on your hair type and aftercare. We'll share simple aftercare tips with you.</p></details>
+      <details><summary>Can I get a consultation before deciding?</summary><p>Of course. Every service starts with a free consultation, and you can also message us photos on WhatsApp.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+.book{background:linear-gradient(160deg,var(--ink),#3d1838);color:#f6e9ee}
+.book-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:start}
+.book h2{font-size:clamp(36px,5vw,56px);color:#f6e9ee}.book .kicker{color:#d9b97e}
+.book .sub{color:rgba(246,233,238,.78);max-width:42ch;margin:16px 0 0}
+.reassure{display:grid;gap:12px;margin-top:30px;padding:0;list-style:none}.reassure li{display:flex;gap:12px;align-items:center;font-size:15.5px}.reassure svg{color:#d9b97e;width:20px;height:20px}
+form{background:var(--surface);color:var(--ink);border-radius:26px;padding:32px;display:grid;gap:16px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+form h3{font-size:26px}form .hint{margin:-8px 0 0;color:var(--muted);font-size:14.5px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500}
+input,select,textarea{font:400 16px var(--body);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:13px 14px;width:100%;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 22%,transparent)}
+textarea{min-height:92px;resize:vertical}.err{color:var(--accent);font-size:14px;min-height:1.2em;margin:0}
+form .btn{justify-content:center;width:100%}.small{font-size:12.5px;color:var(--muted);text-align:center;margin:0}
+.done{display:none;text-align:center;padding:40px 10px}.done .ok{width:64px;height:64px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:var(--tint);color:var(--accent)}.done h3{font-size:30px;margin-bottom:8px}.done p{color:var(--muted);margin:0 0 6px}
+@media (max-width:900px){.book-grid{grid-template-columns:1fr}.row{grid-template-columns:1fr}}
+</style>
+<section class="book" id="book">
+  <div class="wrap book-grid">
+    <div>
+      <p class="kicker">Book your visit</p>
+      <h2>Your chair is ready</h2>
+      <p class="sub">Choose your service, pick a time, and we'll confirm on WhatsApp within minutes.</p>
+      <ul class="reassure">
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Takes 30 seconds</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>No advance payment</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Free reschedule up to 2 hours before</li>
+      </ul>
+    </div>
+    <form id="form" novalidate>
+      <div id="fields" style="display:grid;gap:16px">
+        <h3>Request an appointment</h3>
+        <p class="hint">Fill in your details and we'll confirm your slot.</p>
+        <div class="row">
+          <label for="f-name">Your name<input id="f-name" name="name" placeholder="e.g. Priya Sharma" autocomplete="name"></label>
+          <label for="f-phone">Phone / WhatsApp<input id="f-phone" name="phone" inputmode="numeric" placeholder="10-digit mobile number" autocomplete="tel"></label>
+        </div>
+        <label for="f-svc">Service<select id="f-svc" name="service"><option value="">Select a service</option><option>Haircut &amp; Styling</option><option>Hair Colour &amp; Highlights</option><option>Keratin &amp; Smoothening</option><option>Facials &amp; Clean-ups</option><option>Bridal &amp; Party Makeup</option><option>Manicure &amp; Pedicure</option></select></label>
+        <div class="row">
+          <label for="f-date">Preferred date<input id="f-date" name="date" type="date"></label>
+          <label for="f-time">Preferred time<select id="f-time" name="time"><option value="">Any time</option><option>Morning (10 AM – 1 PM)</option><option>Afternoon (1 – 5 PM)</option><option>Evening (5 – 9 PM)</option></select></label>
+        </div>
+        <label for="f-msg">Message (optional)<textarea id="f-msg" name="message" placeholder="Tell us about the look you want"></textarea></label>
+        <p class="err" id="err" role="alert"></p>
+        <button class="btn btn-p" type="submit">Send my enquiry →</button>
+        <p class="small">Demo form: your details are not sent anywhere.</p>
+      </div>
+      <div class="done" id="done" role="status">
+        <div class="ok"><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></div>
+        <h3>Thank you, <span id="done-name"></span></h3>
+        <p>We'll message you on WhatsApp within 15 minutes (during salon hours).</p>
+        <p style="font-size:13px">Demo form: nothing was sent.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<style>
+.c-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:stretch}
+.c-list{display:grid;gap:16px;margin-top:30px}
+.c-list div{display:flex;gap:16px;align-items:start}.c-list .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--tint);color:var(--accent);flex:none}
+.c-list b{display:block;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.map{border-radius:var(--r);border:1px solid var(--line);min-height:320px;position:relative;overflow:hidden;background:
+ linear-gradient(90deg,transparent 48%,var(--surface) 48%,var(--surface) 52%,transparent 52%),
+ linear-gradient(0deg,transparent 30%,var(--surface) 30%,var(--surface) 33%,transparent 33%),
+ linear-gradient(35deg,transparent 64%,var(--surface) 64%,var(--surface) 66.5%,transparent 66.5%),
+ repeating-linear-gradient(0deg,var(--tint) 0 38px,color-mix(in srgb,var(--tint) 70%,var(--bg)) 38px 40px)}
+.pin{position:absolute;left:50%;top:44%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;gap:6px}
+.pin span{background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;font-size:13.5px;font-weight:700;white-space:nowrap}
+.pin svg{width:34px;height:34px;color:var(--accent);fill:var(--accent);stroke:var(--surface)}
+.map small{position:absolute;left:14px;bottom:12px;font-size:12px;color:var(--muted)}
+@media (max-width:900px){.c-grid{grid-template-columns:1fr}}
+</style>
+<section id="contact">
+  <div class="wrap c-grid">
+    <div>
+      <p class="kicker">Visit us</p>
+      <h2>Find us in Koramangala</h2>
+      <p class="lead">Just a few minutes from Forum Mall, with easy parking nearby.</p>
+      <div class="c-list">
+        <div><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><b>Address</b>5th Block, Koramangala, Bengaluru</span></div>
+        <div><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></span><span><b>Call or WhatsApp</b>+91 98XXX XXXXX</span></div>
+        <div><span class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><b>Hours</b>Open daily, 10 AM – 9 PM</span></div>
+      </div>
+    </div>
+    <div class="map" role="img" aria-label="Illustrated map showing the salon in 5th Block, Koramangala">
+      <div class="pin"><span>Glow &amp; Grace</span><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M12 22s-7-6.4-7-12a7 7 0 0114 0c0 5.6-7 12-7 12z"/><circle cx="12" cy="10" r="2.6" fill="var(--surface)"/></svg></div>
+      <small>Illustrative map</small>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--ink);color:#f6e9ee;padding:64px 0 110px;font-size:15px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
+footer h4{font:700 12px var(--body);letter-spacing:.16em;text-transform:uppercase;color:#d9b97e;margin:0 0 14px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}footer a{color:rgba(246,233,238,.82);text-decoration:none}footer a:hover{color:#fff}
+footer .brand b{font:600 26px var(--display);display:block;margin-bottom:10px}footer .brand p{color:rgba(246,233,238,.7);margin:0;max-width:32ch}
+.legal{margin-top:48px;padding-top:22px;border-top:1px solid rgba(246,233,238,.15);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13px;color:rgba(246,233,238,.6)}
+@media (max-width:900px){.f-grid{grid-template-columns:1fr 1fr}}@media (max-width:520px){.f-grid{grid-template-columns:1fr}}
+.sticky{display:none}
+@media (max-width:720px){.sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;justify-content:space-between;align-items:center;gap:12px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 8px 8px 20px;font-size:15px;font-weight:500;box-shadow:0 14px 30px -12px rgba(43,22,48,.5)}.sticky .btn{padding:11px 18px}}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="brand"><b>Glow &amp; Grace</b><p>Hair, skin and beauty in Koramangala. On time, spotless, and planned around you.</p></div>
+      <div><h4>Services</h4><ul><li><a href="#services">Haircut &amp; Styling</a></li><li><a href="#services">Hair Colour</a></li><li><a href="#services">Keratin</a></li><li><a href="#services">Bridal Makeup</a></li></ul></div>
+      <div><h4>Salon</h4><ul><li><a href="#process">Your visit</a></li><li><a href="#team">Stylists</a></li><li><a href="#faq">FAQ</a></li><li><a href="#book">Book now</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li>+91 98XXX XXXXX</li><li>5th Block, Koramangala</li><li>10 AM – 9 PM, daily</li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 Glow &amp; Grace Unisex Salon. Sample business for a portfolio project.</span><span>Copy written with a structured prompt chain · Future Interns Prompt Engineering Task 1</span></div>
+  </div>
+</footer>
+<div class="sticky"><span>Book in 30 seconds</span><a class="btn btn-p" href="#book">Book now</a></div>
+
+<script>
+document.querySelectorAll('[data-svc]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('f-svc').value=a.dataset.svc}));
+const d=document.getElementById('f-date');try{d.min=new Date().toISOString().slice(0,10)}catch(e){}
+document.getElementById('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=document.getElementById('f-name').value.trim(),phone=document.getElementById('f-phone').value.replace(/\D/g,''),err=document.getElementById('err');
+  if(!name){err.textContent='Please enter your name.';document.getElementById('f-name').focus();return}
+  if(phone.length!==10){err.textContent='Please enter a 10-digit mobile number.';document.getElementById('f-phone').focus();return}
+  err.textContent='';
+  document.getElementById('done-name').textContent=name.split(' ')[0]+'!';
+  document.getElementById('fields').style.display='none';
+  document.getElementById('done').style.display='block';
+});
+</script>
+</body>
+</html>
